@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { api, Button, Card, Field, inputCls, inputMutedCls, Monogram, PageHeader, Pill, useToast } from "@/components/ui";
 import { ExternalAccess, type TokenRow } from "@/components/settings/ExternalAccess";
+import { ChangePassword } from "@/components/settings/ChangePassword";
 
 export type AccountRow = {
   id: "meta" | "linkedin" | "x" | "reddit" | "medium" | "quora";
@@ -368,6 +369,8 @@ export function SettingsClient({
       </div>
 
       <ExternalAccess mcpUrl={mcp.url} initial={mcp.tokens} />
+
+      <ChangePassword />
     </>
   );
 }
